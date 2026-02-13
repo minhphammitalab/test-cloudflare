@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔬 Test Apps Script + Cloudflare</h1>
+        
+        <div class="card">
+            <h2>1. Test kết nối API</h2>
+            <button id="btnPing">Ping API</button>
+            <div id="pingResult" class="result"></div>
+        </div>
+
+        <div class="card">
+            <h2>2. Lấy dữ liệu sản phẩm</h2>
+            <button id="btnGetData">Lấy Data</button>
+            <div id="dataResult" class="result"></div>
+            <table id="dataTable" class="hidden">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Tên sản phẩm</th>
+                        <th>Trạng thái</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>3. Thời gian phản hồi</h2>
+            <div id="responseTime" class="result"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
